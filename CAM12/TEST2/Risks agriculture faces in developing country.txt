@@ -1,23 +1,15 @@
--- SUMMARY 
-These passages are a synthesis of an online debate about challenges that small-holder farmers face in developing countries 
-In general, farmers everywhere are facing some problems, including extreme weather,price volatility  in input and product market.
-However small-scale farmers from developing countries are dealing with some other problems coming from both nature and human.
-In favor of nature, some challenges are adverse weather, rain fall, soil quality. And human aspect, challenges are infrastructure, financial system
-market, knowledge and technology. The aim of debate is to address(figure out) the root cause of agriculture system'inability which is identified
-as a driver of their dependency on fossil fuel and unsupportive government policies.
-Firstly, some commentators believe that government plays an important role in reducing risks for the farmers. Firstly, government should improve
-basic infrastructure. For example, improving transportation system can get food to market more easily and efficiently. Beside that, government 
-should build food storages to reduce losses. Secondly, procurement and holding stocks by government can also help mitigate the wild swing in 
-food prices by alleviating uncertainties about the market supply. Thirdly, subsidies from government can reduce small-scale farmer's vulnerability. 
-But some essayist believe that financial support does not necessarily translate into  increase food security, And it does not compensate for 
-stranglehold exercised by private trader.
-In additionally, some commentators suggested private risk management tools such as private insurance, commodity future markets and rural finance 
-also helps peasant from developing countries  mitigate the risks. By using these tools, they allow to invest in improvements. On the other hand,
-These financial support schemes often encourage the farmers adopt high technology solution in agricultural acitivities, which in the medium term
-may raise prodution costs beyond the value of their harvest.
-Some professional warn that when future markets is excessily financialised lead to price volatility, which is increase farmers'food insecurity.
-Therefore, some participants believe that the more transparent the market is, the less risks farmers have to face.
-Climate change is one of the challenges that small-scale farmer has to face. Because climate change exacerbate the madnitude 
-and frequency of extreme weather events. Some commentators suggest that the farmers should diversify their plant and breed animal 
-which is relisiant to new climate trends
-Finally, the reason of price volatility comes from intermediary traders, who take advantages of farmers, dictate the price.
+The passages discuss the challenges faced by smallholder farmers in developing countries.
+While farmers globally encounter issues such as extreme weather and market price fluctuations, those in developing regions 
+face additional natural and human-related difficulties.
+Natural factors include irregular rainfall and poor soil quality, whereas human-related challenges involve inadequate infrastructure, 
+limited financial access, and insufficient technological support.
+Some commentators emphasize the government’s role in mitigating risks through better infrastructure, storage facilities, 
+and price stabilization policies.
+However, others argue that financial aid alone does not ensure food security due to market domination by private traders.
+Private risk management mechanisms, such as insurance and futures markets, 
+can provide stability but may also increase production costs.
+Furthermore, the growing financialization of agricultural markets may worsen price volatility.
+Climate change exacerbates these risks by intensifying extreme weather events.
+Experts recommend adopting resilient crops and livestock breeds to adapt to changing conditions.
+Overall, the debate highlights that effective governance, transparent markets, 
+and sustainable agricultural practices are crucial to reducing farmers’ vulnerability in developing nations.
